@@ -1,0 +1,116 @@
+<<<<<<< HEAD
+<<<<<<< HEAD
+# -------------------------------
+# Java / Spring Boot Projects
+# -------------------------------
+
+# Compiled class files
+*.class
+
+# Log files
+=======
+=======
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+# Compiled class file
+*.class
+
+# Log file
+<<<<<<< HEAD
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+=======
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+# -------------------------------
+# Eclipse / STS
+# -------------------------------
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders/
+
+# Eclipse Core
+.project
+.classpath
+
+# STS / Spring Tool Suite
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# -------------------------------
+# IntelliJ IDEA
+# -------------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+out/
+
+# -------------------------------
+# VS Code
+# -------------------------------
+.vscode/
+
+# -------------------------------
+# Build tools
+# -------------------------------
+target/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# -------------------------------
+# Packages
+# -------------------------------
+=======
+.metadata/
+# Package Files #
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+=======
+.metadata/
+# Package Files #
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+<<<<<<< HEAD
+<<<<<<< HEAD
+# -------------------------------
+# OS files
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# JVM crash logs
+# -------------------------------
+=======
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+=======
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+>>>>>>> 410c71d99d1e918e41cdc735040fdc3c2a52d55c
+hs_err_pid*
+replay_pid*
